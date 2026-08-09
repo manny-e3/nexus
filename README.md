@@ -31,7 +31,7 @@ Users can **register**, build a **profile**, and **follow** other members — de
 
 ```bash
 git clone <your-repo-url>
-cd abbey
+cd nexus
 
 # Copy the example env file
 cp .env.example .env
